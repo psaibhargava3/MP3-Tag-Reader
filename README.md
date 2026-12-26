@@ -1,2 +1,2 @@
 # MP3-Tag-Reader
-removea all zone identifire files
+remove all zone identifire files
